@@ -19,14 +19,14 @@ const categories: Category[] = ["전체", "스포츠", "미디어", "라이프",
 
 
 const heroQuestions = [
+  { icon: "🎬", question: "올해 극장 관객 1위 영화는?", slug: "korea-box-office-2026" },
   { icon: "🤖", question: "한국인이 가장 많이 쓰는 AI 앱은?", slug: "korea-ai-app-users" },
-  { icon: "🏆", question: "게임어워드 최다 후보 게임은?", slug: "the-game-awards-nominations-2026" },
   { icon: "⚾", question: "이번 FA 시장에서 가장 큰 계약은?", slug: "kbo-fa-contracts-2027" },
+  { icon: "🏆", question: "게임어워드 최다 후보 게임은?", slug: "the-game-awards-nominations-2026" },
   { icon: "💰", question: "역대 FA 최고 계약금액은?", slug: "kbo-fa-contracts-all-time" },
   { icon: "⚾️", question: "아시안게임 야구 최다 우승국은?", slug: "asian-games-baseball-champions" },
   { icon: "🍿", question: "이번 주 넷플릭스 영화 1위는?", slug: "netflix-korea-films-weekly" },
   { icon: "🚗", question: "가장 많이 팔린 수입차 브랜드는?", slug: "korea-import-car-brands" },
-  { icon: "🎬", question: "올해 극장 관객 1위 영화는?", slug: "korea-box-office-2026" },
   { icon: "🐉", question: "전 세계에서 가장 인기 있는 애니는?", slug: "anime-all-time-popular" },
   { icon: "🏟️", question: "올해 홈 관중이 가장 많은 구단은?", slug: "kbo-attendance-2026" },
   { icon: "🎮", question: "PC방에서 가장 많이 하는 게임은?", slug: "korea-pc-games-share" },
@@ -60,7 +60,8 @@ function hotRankings(day: string, pages: HomeRanking[], slugByTitle: Record<stri
   let seed = [...day].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261) >>> 0;
   const random = () => { seed = (seed + 0x6d2b79f5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-  return pool.slice(0, count);
+  const featured = ["korea-box-office-2026", "korea-ai-app-users", "kbo-fa-contracts-2027", "netflix-korea-films-weekly", "korea-import-car-brands"];
+  return [...featured.filter((slug) => pool.includes(slug)), ...pool.filter((slug) => !featured.includes(slug))].slice(0, count);
 }
 
 const upcoming = ["프로야구 선수 연봉", "KBO 통산 홈런", "KBO 통산 투수승", "유튜버 구독자", "유튜버 추정 수입", "아파트 실거래가", "국내 대학 입결", "직업별 평균 연봉", "게임 매출", "모바일 앱 사용자", "치킨 브랜드 매장 수", "커피 프랜차이즈 매장 수", "편의점 매출", "항공사 이용객", "세계 축구클럽 가치", "역대 예능 시청률", "음원 스트리밍", "아이돌 앨범 판매", "웹툰 인기", "배달앱 사용자", "전기차 판매", "국내 캠핑장 인기", "반려견 품종", "세계 공항 이용객"];
