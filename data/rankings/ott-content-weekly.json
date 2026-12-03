@@ -1,98 +1,98 @@
 {
   "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
-  "weekStart": "2026-11-16",
-  "weekEnd": "2026-11-22",
-  "checkedAt": "2026-11-26",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "checkedAt": "2026-12-03",
   "rows": [
     {
       "rank": 1,
       "title": "The Blue Road",
       "season": "Limited Series",
-      "weeks": 1,
-      "videoId": 81941627,
+      "weeks": 2,
       "titleKo": "푸른길",
-      "image": "/ranking-images/netflix/81941627.jpg"
+      "image": "/ranking-images/netflix/81941627.jpg",
+      "videoId": 81941627
     },
     {
       "rank": 2,
-      "title": "The Devil's Plan",
-      "season": "Season 3",
+      "title": "Good Partner",
+      "season": "Season 2",
       "weeks": 2,
-      "videoId": 82132424,
-      "titleKo": "데블스 플랜",
-      "image": "/ranking-images/netflix/82132424.jpg"
+      "titleKo": "굿파트너",
+      "image": "/ranking-images/netflix/83355633.jpg",
+      "videoId": 83355633
     },
     {
       "rank": 3,
-      "title": "Good Partner",
-      "season": "Season 2",
-      "weeks": 1,
-      "videoId": 83355633,
-      "titleKo": "굿파트너",
-      "image": "/ranking-images/netflix/83355633.jpg"
+      "title": "The Devil's Plan",
+      "season": "Season 3",
+      "weeks": 3,
+      "titleKo": "데블스 플랜",
+      "image": "/ranking-images/netflix/82132424.jpg",
+      "videoId": 82132424
     },
     {
       "rank": 4,
-      "title": "Sword & Silence",
-      "season": "Season 1",
-      "weeks": 2,
-      "videoId": 82799831,
-      "titleKo": "문무",
-      "image": "/ranking-images/netflix/82799831.jpg"
+      "title": "100 Days of Deception",
+      "season": "Limited Series",
+      "weeks": 8,
+      "titleKo": "100일의 거짓말",
+      "image": "/ranking-images/netflix/82682434.jpg",
+      "videoId": 82682434
     },
     {
       "rank": 5,
-      "title": "100 Days of Deception",
-      "season": "Limited Series",
-      "weeks": 7,
-      "videoId": 82682434,
-      "titleKo": "100일의 거짓말",
-      "image": "/ranking-images/netflix/82682434.jpg"
+      "title": "Nine to Six",
+      "season": "Season1",
+      "weeks": 1,
+      "titleKo": "나인 투 식스",
+      "image": "/ranking-images/netflix/83373837.jpg",
+      "videoId": 83373837
     },
     {
       "rank": 6,
-      "title": "Doctor X: Mafia in White",
-      "season": "Limited Series",
-      "weeks": 7,
-      "videoId": 82682380,
-      "titleKo": "닥터X: 하얀 마피아의 시대",
-      "image": "/ranking-images/netflix/82682380.jpg"
+      "title": "Sword & Silence",
+      "season": "Season 1",
+      "weeks": 3,
+      "titleKo": "문무",
+      "image": "/ranking-images/netflix/82799831.jpg",
+      "videoId": 82799831
     },
     {
       "rank": 7,
       "title": "The Devil's Plan B",
       "season": "Season 1",
-      "weeks": 1,
-      "videoId": 83193647,
+      "weeks": 2,
       "titleKo": "데블스플랜 B",
-      "image": "/ranking-images/netflix/83193647.jpg"
+      "image": "/ranking-images/netflix/83193647.jpg",
+      "videoId": 83193647
     },
     {
       "rank": 8,
-      "title": "Dead-End Job",
-      "season": "Limited Series",
-      "weeks": 4,
-      "videoId": 81997888,
-      "titleKo": "꿀알바",
-      "image": "/ranking-images/netflix/81997888.jpg"
+      "title": "I am Solo",
+      "season": "Part 34",
+      "weeks": 8,
+      "titleKo": "나는 솔로",
+      "image": "/ranking-images/netflix/83179885.jpg",
+      "videoId": 83179885
     },
     {
       "rank": 9,
-      "title": "I am Solo",
-      "season": "Part 34",
-      "weeks": 7,
-      "videoId": 83179885,
-      "titleKo": "나는 솔로",
-      "image": "/ranking-images/netflix/83179885.jpg"
+      "title": "Doctor X: Mafia in White",
+      "season": "Limited Series",
+      "weeks": 8,
+      "titleKo": "닥터X: 하얀 마피아의 시대",
+      "image": "/ranking-images/netflix/82682380.jpg",
+      "videoId": 82682380
     },
     {
       "rank": 10,
       "title": "Romance School : First & Again",
       "season": "Season 2",
-      "weeks": 3,
-      "videoId": 83115109,
+      "weeks": 4,
       "titleKo": "연애기숙학교 돌싱N모솔",
-      "image": "/ranking-images/netflix/83115109.jpg"
+      "image": "/ranking-images/netflix/83115109.jpg",
+      "videoId": 83115109
     }
   ]
 }

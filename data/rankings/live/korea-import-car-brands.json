@@ -1,68 +1,68 @@
 {
   "source": "https://www.kaida.co.kr/ko/statistics/NewRegistList.do",
-  "month": "2026-10",
-  "total": 31117,
+  "month": "2026-11",
+  "total": 33025,
   "rows": [
     {
       "rank": 1,
       "brand": "Tesla",
-      "count": 9165,
-      "share": 29.45
+      "count": 12706,
+      "share": 38.47
     },
     {
       "rank": 2,
-      "brand": "Mercedes-Benz",
-      "count": 6744,
-      "share": 21.67
+      "brand": "BMW",
+      "count": 6337,
+      "share": 19.19
     },
     {
       "rank": 3,
-      "brand": "BMW",
-      "count": 5633,
-      "share": 18.1
+      "brand": "Mercedes-Benz",
+      "count": 4009,
+      "share": 12.14
     },
     {
       "rank": 4,
       "brand": "Volvo",
-      "count": 1682,
-      "share": 5.41
+      "count": 1525,
+      "share": 4.62
     },
     {
       "rank": 5,
-      "brand": "BYD",
-      "count": 1594,
-      "share": 5.12
+      "brand": "Lexus",
+      "count": 1515,
+      "share": 4.59
     },
     {
       "rank": 6,
-      "brand": "Lexus",
-      "count": 1346,
-      "share": 4.33
+      "brand": "BYD",
+      "count": 1362,
+      "share": 4.12
     },
     {
       "rank": 7,
-      "brand": "Toyota",
-      "count": 1038,
-      "share": 3.34
+      "brand": "Porsche",
+      "count": 1040,
+      "share": 3.15
     },
     {
       "rank": 8,
-      "brand": "Volkswagen",
-      "count": 950,
-      "share": 3.05
+      "brand": "Toyota",
+      "count": 979,
+      "share": 2.96
     },
     {
       "rank": 9,
-      "brand": "Porsche",
-      "count": 768,
-      "share": 2.47
+      "brand": "Volkswagen",
+      "count": 810,
+      "share": 2.45
     },
     {
       "rank": 10,
       "brand": "MINI",
-      "count": 704,
-      "share": 2.26
+      "count": 641,
+      "share": 1.94
     }
   ],
-  "checkedAt": "2026-11-26"
+  "checkedAt": "2026-12-03"
 }
