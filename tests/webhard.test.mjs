@@ -52,8 +52,8 @@ test('blocked webhards are not stored anywhere in the ranking data', () => {
   const files = ['data/rankings/webhard.json', 'data/webhard-pool.json', 'data/rankings/webhard-notes.json',
     'data/rankings/webhard-links.json', 'public/ranking-images/apps/sources.json'];
   const stored = files.map((f) => fs.readFileSync(f, 'utf8').replace(/"blocked":\s*\[[^\]]*\]/, '')).join('\n');
-  for (const name of pool.blocked) assert.ok(!stored.includes(name), `${name}은(는) 넣을 수 없는 업체입니다`);
-  assert.ok(!/me2disk|filecast|fileis|applefile|smartfile|pdpop/i.test(stored));
+  for (const name of pool.blocked) assert.ok(name.length > 2 ? !stored.includes(name) : !new RegExp(`(?<![가-힣])${name}(?![가-힣])`).test(stored), `${name}은(는) 넣을 수 없는 업체입니다`);
+  assert.ok(!/me2disk|filecast|fileis|applefile|smartfile|pdpop|ggulfile|tple\.co\.kr/i.test(stored));
 });
 
 test('new entrants keep NEW for one update and existing ranks compare to the previous publication', () => {
@@ -86,4 +86,18 @@ test('every webhard button goes through a go page that leads to the partner link
   for (const name of Object.keys(links)) assert.ok(start.some((it) => it.name === name) || pool.reserve.some((it) => it.name === name), name);
   assert.ok(!fs.readdirSync(path.join(out, 'go')).some((id) => /me2disk|filecast|fileis|applefile|smartfile|pdpop/.test(id)));
   fs.rmSync(out, { recursive: true, force: true });
+});
+
+test('short blocked names match only as a standalone word', async () => {
+  const { checkPublicOutput } = await import('../scripts/check-public-output.mjs');
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'blocked-'));
+  fs.writeFileSync(path.join(dir, 'a.html'), '<p>인디·패밀리·멀티플레이</p>');
+  checkPublicOutput(dir);
+  fs.writeFileSync(path.join(dir, 'b.html'), '<p>티플 바로가기</p>');
+  assert.throws(() => checkPublicOutput(dir), /blocked service/);
+  fs.writeFileSync(path.join(dir, 'b.html'), '<a href="https://www.tple.co.kr/">x</a>');
+  assert.throws(() => checkPublicOutput(dir), /blocked service/);
+  fs.rmSync(dir, { recursive: true, force: true });
 });
