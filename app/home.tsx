@@ -19,9 +19,10 @@ const categories: Category[] = ["전체", "스포츠", "미디어", "라이프",
 
 
 const heroQuestions = [
+  { icon: "🍿", question: "이번 주 넷플릭스 영화 1위는?", slug: "netflix-korea-films-weekly" },
+  { icon: "📺", question: "이번 주 넷플릭스 TV 1위는?", slug: "ott-content-weekly" },
   { icon: "⚾", question: "이번 FA 시장에서 가장 큰 계약은?", slug: "kbo-fa-contracts-2027" },
   { icon: "🎬", question: "올해 극장 관객 1위 영화는?", slug: "korea-box-office-2026" },
-  { icon: "🍿", question: "이번 주 넷플릭스 영화 1위는?", slug: "netflix-korea-films-weekly" },
   { icon: "🚗", question: "11월 수입차 등록 1위 브랜드는?", slug: "korea-import-car-brands" },
   { icon: "🤖", question: "한국인이 가장 많이 쓰는 AI 앱은?", slug: "korea-ai-app-users" },
   { icon: "🏆", question: "게임어워드 최다 후보 게임은?", slug: "the-game-awards-nominations-2026" },
@@ -60,7 +61,7 @@ function hotRankings(day: string, pages: HomeRanking[], slugByTitle: Record<stri
   let seed = [...day].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261) >>> 0;
   const random = () => { seed = (seed + 0x6d2b79f5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-  const featured = ["kbo-fa-contracts-2027", "korea-box-office-2026", "netflix-korea-films-weekly", "korea-import-car-brands", "korea-ai-app-users"];
+  const featured = ["netflix-korea-films-weekly", "ott-content-weekly", "kbo-fa-contracts-2027", "korea-box-office-2026", "korea-import-car-brands"];
   return [...featured.filter((slug) => pool.includes(slug)), ...pool.filter((slug) => !featured.includes(slug))].slice(0, count);
 }
 
