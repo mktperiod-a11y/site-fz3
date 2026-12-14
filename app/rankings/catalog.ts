@@ -13,7 +13,7 @@ export const catalog = [
   { category: "IT·게임", icon: "🎮", title: "국내 인기 모바일 게임 순위", color: "purple" },
   { category: "IT·게임", icon: "🖥️", title: "국내 인기 PC 게임 순위", color: "navy" },
   { category: "미디어", icon: "🍿", title: "이번 주 넷플릭스 영화 TOP 10", color: "red" },
-  { category: "IT·게임", icon: "🏆", title: "2026 게임어워드 최다 후보 지명 게임 TOP 9", color: "purple" },
+  { category: "IT·게임", icon: "🏆", title: "2026 게임어워드 최다 수상 게임 TOP 3", color: "purple" },
   { category: "스포츠", icon: "🏟️", title: "2026 KBO 팀 순위", color: "blue" },
   { category: "스포츠", icon: "💥", title: "2026 KBO 홈런 순위 TOP 10", color: "blue" },
   { category: "라이프", icon: "🚗", title: "수입차 브랜드 등록 순위 TOP 10", color: "navy" },

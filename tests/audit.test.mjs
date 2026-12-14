@@ -96,12 +96,12 @@ test('FA contracts preserve conditional totals, historical contracts and shared 
  for(const p of [current,historical])for(const r of p.rows)assert.match(r.sourceUrl,/^https:\/\//);
 });
 
-test('new trends preserve survey scope, nomination ties and separate bookstore periods',()=>{
+test('new trends preserve survey scope, award ties and separate bookstore periods',()=>{
  const by=Object.fromEntries(pages.map(p=>[p.slug,p]));
  const ai=by['korea-ai-app-users'],tga=by['the-game-awards-nominations-2026'];
  const travel=by['year-end-travel-city-searches-2026'],books=by['weekly-bookstore-bestsellers'];
  assert.equal(ai.rows.length,10);assert.equal(ai.rows[0].value,'약 2,551만명');assert.match(ai.basis,/표본 추정/);
- assert.deepEqual(Array.from(tga.rows,r=>r.rank),[1,2,2,4,5,5,5,8,8]);
+ assert.deepEqual(Array.from(tga.rows,r=>[r.name,r.value,r.rank]),[['Grand Theft Auto VI','8관왕',1],['Pokémon Pokopia','2관왕',2],['Big Walk','2관왕',2]]);
  assert.equal(travel.rows.length,3);assert.deepEqual(Array.from(travel.rows,r=>r.name),['오사카','후쿠오카','도쿄']);
  assert.match(travel.description,/사전 검색/);
  assert.ok(books.unranked);assert.equal(books.rows.length,8);assert.equal(books.comparison.rows.length,5);

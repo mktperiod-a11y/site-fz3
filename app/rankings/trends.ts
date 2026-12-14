@@ -4,8 +4,7 @@ import artwork from '../../data/rankings/trend-assets.json';
 const CHECKED = '2026.11.26';
 const AI_SOURCE = 'https://nwww.newsis.com/view/NISX20261110_0003861516';
 const TGA_SOURCE = 'https://thegameawards.com/categories';
-const XBOX = 'https://news.xbox.com/en-us/2026/11/17/the-game-awards-2026-nominees-on-xbox/';
-const NINTENDO = 'https://www.nintendo.com/us/whatsnew/congrats-to-the-game-awards-2026-nominees/';
+const TGA_WINNERS = 'https://store.epicgames.com/news/the-game-awards-2026-winners-nominees-list';
 const BOOK_SOURCE = 'https://www.gangneungnews.kr/news/articleView.html?idxno=70408';
 const TRAVEL_SOURCE = 'https://digitalchosun.dizzo.com/site/data/html_dir/2026/11/25/2026112580066.html';
 
@@ -15,16 +14,10 @@ export const aiAppUsers = [
   { name: '에이닷', users: 89 }, { name: '제미나이 노트북', users: 73 }, { name: '뤼튼', users: 37 }, { name: '마누스 AI', users: 30 },
 ];
 
-export const tgaNominations = [
-  { name: 'Grand Theft Auto VI', count: 8, note: 'GTA VI · 올해의 게임·게임 디렉션 등', source: XBOX },
-  { name: 'CONTROL Resonant', count: 6, note: '컨트롤 레조넌트 · 올해의 게임·아트·오디오 등', source: XBOX },
-  { name: 'Resident Evil Requiem', count: 6, note: '바이오하자드 레퀴엠 · 올해의 게임·연기 등', source: XBOX },
-  { name: 'Phantom Blade Zero', count: 5, note: '팬텀 블레이드 제로 · 올해의 게임·액션 등', source: 'https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced' },
-  { name: 'Big Walk', count: 4, note: '인디·패밀리·멀티플레이·게임즈 포 임팩트', source: NINTENDO },
-  { name: '007 First Light', count: 4, note: '올해의 게임·내러티브·액션 어드벤처·연기', source: NINTENDO },
-  { name: 'The Legend of Zelda: Ocarina of Time', count: 4, note: '젤다의 전설 시간의 오카리나 · 올해의 게임·음악 등', source: NINTENDO },
-  { name: 'Ace Combat 8: Wings of Theve', count: 3, note: '에이스 컴뱃 8 · 액션·오디오·음악', source: XBOX },
-  { name: 'Gears of War: E-Day', count: 3, note: '기어스 오브 워 E-Day · 액션·멀티플레이·접근성', source: XBOX },
+export const tgaAwards = [
+  { name: 'Grand Theft Auto VI', count: 8, note: 'GTA VI · 올해의 게임 포함 8관왕', source: TGA_SOURCE },
+  { name: 'Pokémon Pokopia', count: 2, note: '포켓몬 포코피아 · 패밀리·시뮬레이션/전략', source: TGA_WINNERS },
+  { name: 'Big Walk', count: 2, note: '게임즈 포 임팩트·멀티플레이', source: TGA_WINNERS },
 ];
 
 export const bookCharts = [
@@ -54,21 +47,21 @@ export const trendPages: RankingPage[] = [
     ],
   },
   {
-    slug: 'the-game-awards-nominations-2026', title: '2026 게임어워드 최다 후보 지명 게임 TOP 9', category: 'IT·게임',
-    date: '2026.11.17 후보 발표 · 11월 26일 확인', auditDate: CHECKED,
-    basis: 'The Game Awards 2026 · 3회 이상 후보 지명 게임 9개 · 연기 부문 포함 · 공동 순위',
-    dataLabel: '2026 TGA 후보 지명 횟수',
-    description: '2026 게임어워드에서 3회 이상 후보로 지명된 게임 9개를 비교합니다. GTA VI가 8회로 가장 많고 CONTROL Resonant와 Resident Evil Requiem이 6회로 뒤를 잇습니다. 연기 부문은 해당 게임에 포함하며 수상 횟수·판매량·이용자 투표수 순위가 아닙니다.',
-    source: 'TGA 공식 후보 · Xbox Wire·Nintendo 후보 안내 교차 확인', sourceUrl: TGA_SOURCE,
-    sources: [{ name: 'Xbox 공식 후보 안내', url: XBOX }, { name: 'Nintendo 공식 후보 안내', url: NINTENDO }, { name: 'Gematsu 후보 목록', url: 'https://www.gematsu.com/2026/11/the-game-awards-2026-nominees-announced' }],
-    rows: tgaNominations.map(r => ({ name: r.name, value: `${r.count}회`, note: r.note, rank: tgaNominations.findIndex(other => other.count === r.count) + 1, sourceUrl: r.source,
+    slug: 'the-game-awards-nominations-2026', title: '2026 게임어워드 최다 수상 게임 TOP 3', category: 'IT·게임',
+    date: '2026.12.10 시상식 · 12월 14일 확인', auditDate: '2026.12.14',
+    basis: 'The Game Awards 2026 · 2개 이상 수상한 게임 · Players’ Voice 포함 · 공동 순위',
+    dataLabel: '2026 TGA 수상 횟수',
+    description: '2026 게임어워드에서 두 개 이상의 상을 받은 게임을 비교합니다. GTA VI가 올해의 게임과 Players’ Voice를 포함해 8관왕을 차지했고, Pokémon Pokopia와 Big Walk가 각각 2관왕으로 공동 2위입니다. 후보 지명 횟수·판매량 순위가 아닙니다.',
+    source: 'The Game Awards 공식 수상 결과 · Epic Games 수상 목록 교차 확인', sourceUrl: TGA_SOURCE,
+    sources: [{ name: '전체 수상 목록 교차 확인 · Epic Games', url: TGA_WINNERS }],
+    rows: tgaAwards.map(r => ({ name: r.name, value: `${r.count}관왕`, note: r.note, rank: tgaAwards.findIndex(other => other.count === r.count) + 1, sourceUrl: r.source,
       ...(images[r.name] ? { image: `/ranking-images/trends/${images[r.name].file}`, imageSource: images[r.name].source } : {}),
     })),
     faq: [
-      ['가장 많이 후보에 오른 게임은?', '2026년 11월 17일 발표 목록에서 Grand Theft Auto VI가 8회로 가장 많습니다.'],
-      ['수상 결과가 반영된 순위인가요?', '아닙니다. 2026년 12월 10일 현지 시상식 전에 공개된 후보 지명 횟수입니다. 후보 지명과 수상은 구분합니다.'],
-      ['연기상 후보도 포함하나요?', '포함합니다. 특정 게임의 연기자가 후보에 오르면 그 게임의 지명 횟수에 더합니다. 영상화 작품·e스포츠 선수·팀·크리에이터는 게임별 순위에서 제외합니다.'],
-      ['왜 10개가 아닌 9개인가요?', '선택한 발표 자료에서 3회 이상 지명된 게임이 9개입니다. 같은 횟수는 공동 순위로 표시합니다.'],
+      ['2026 게임어워드 올해의 게임은?', 'Grand Theft Auto VI가 올해의 게임을 수상했습니다. 전체 수상 횟수도 8개로 가장 많습니다.'],
+      ['GTA VI는 어떤 상을 받았나요?', '올해의 게임·게임 디렉션·내러티브·음악·오디오·연기·액션/어드벤처와 팬 투표인 Players’ Voice를 받았습니다.'],
+      ['공동 2위 게임은?', 'Pokémon Pokopia와 Big Walk가 각각 두 개의 상을 받아 공동 2위입니다.'],
+      ['왜 TOP 3만 보여주나요?', '두 개 이상 수상한 게임이 세 작품뿐이기 때문입니다. 한 개씩 받은 다수의 게임을 임의의 순서로 나누지 않습니다.'],
     ],
   },
   {
