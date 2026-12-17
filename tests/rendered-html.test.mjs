@@ -43,7 +43,7 @@ test("renders the public ranking site without starter preview metadata", async (
   const cards=html.match(/<article class="rank-card[ "][\s\S]*?<\/article>/g) ?? [];
   assert.ok(cards.length>20);
   for(const card of cards){assert.match(card,/개 항목/);assert.doesNotMatch(card,/<b>1위<\/b>/);}
-  const ticker=html.match(/<section class="ticker">[\s\S]*?<\/section>/)?.[0];
+  const ticker=html.match(/<section class="ticker"[^>]*>[\s\S]*?<\/section>/)?.[0];
   assert.ok(ticker);assert.match(ticker,/순위 보기/);assert.doesNotMatch(ticker,/ 1위 /);
   assert.match(html,/kbo-single-season-home-runs/);
   assert.match(html,/netflix-korea-films-weekly/);

@@ -249,7 +249,7 @@ export default async function RankingDetail({
           dangerouslySetInnerHTML={{ __html: json(schema) }}
         />
       )}
-      <header className="site-header">
+      <header className="site-header" data-place="header">
         <div className="header-inner">
           <BrandLogo href="/" />
           <a className="dp-all" href="/#rankings">
@@ -279,7 +279,7 @@ export default async function RankingDetail({
       )}
 
       <section className="dp-wrap dp-body">
-        <div className="dp-main">
+        <div className="dp-main" data-place="list">
           {p.comparison ? (
             <>
               <div className="dp-head">
@@ -573,7 +573,7 @@ export default async function RankingDetail({
           )}
         </div>
         <aside className="dp-side">
-          <div className="dp-card">
+          <div className="dp-card" data-place="source">
             <h3>자료 출처</h3>
             {p.sourceUrl ? (
               <a
@@ -604,7 +604,7 @@ export default async function RankingDetail({
             </details>
           </div>
           {related.length > 0 && (
-            <div className="dp-card">
+            <div className="dp-card" data-place="related">
               <h3>관련 순위</h3>
               <ul>
                 {related.map((x) => (

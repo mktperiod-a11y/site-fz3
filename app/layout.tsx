@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { GTM_ID, SITE_URL } from "./links";
+import { ClickTracker } from "./click-tracker";
 
 export const metadata: Metadata = {
   title: "순위ZIP | 스포츠·영화·OTT·자동차 순위 한눈에",
@@ -31,6 +32,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased">
         {children}
+        <ClickTracker />
       </body>
     </html>
   );
