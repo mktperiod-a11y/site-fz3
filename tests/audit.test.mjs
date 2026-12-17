@@ -83,11 +83,11 @@ test('every public ranking declares how it stays fresh',()=>{
 test('FA contracts preserve conditional totals, historical contracts and shared ranks',()=>{
  const current=pages.find(p=>p.slug==='kbo-fa-contracts-2027');
  const historical=pages.find(p=>p.slug==='kbo-fa-contracts-all-time');
- assert.equal(current.rows.length,6);
+ assert.equal(current.rows.length,11);
  assert.equal(historical.rows.length,20);
- assert.deepEqual(Array.from(current.rows,r=>r.value),['최대 308억원','최대 195억원','최대 67억원','최대 55억원','최대 15억원','최대 11억원']);
+ assert.deepEqual(Array.from(current.rows,r=>r.value),['최대 308억원','최대 195억원','최대 100억원','최대 67억원','최대 55억원','최대 27억원','최대 25억원','최대 18억원','최대 15억원','최대 14억원','최대 11억원']);
  assert.match(current.rows[0].note,/보장 279억 · 조건부 29억/);
- assert.match(current.rows[4].note,/2\+1년/);
+ assert.match(current.rows[7].note,/2\+1년/);
  const values=historical.rows.map(r=>Number(r.value.replace(/[^\d.]/g,'')));
  for(let i=0;i<values.length;i++)assert.equal(historical.rows[i].rank,values.indexOf(values[i])+1);
  assert.equal(historical.rows[0].name,'구자욱 · 2027 FA');
