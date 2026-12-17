@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { SITE_URL } from "./links";
+import { GTM_ID, SITE_URL } from "./links";
 
 export const metadata: Metadata = {
   title: "순위ZIP | 스포츠·영화·OTT·자동차 순위 한눈에",
@@ -24,6 +24,8 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+        <script dangerouslySetInnerHTML={{ __html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());" }} />
         <link rel="alternate" type="application/rss+xml" title="순위ZIP 업데이트" href="/feed.xml" />
         <link rel="stylesheet" crossOrigin="anonymous" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
       </head>
