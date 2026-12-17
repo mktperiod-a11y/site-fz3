@@ -8,6 +8,7 @@ import { PERSON_SLUGS, portraitOf } from "../portraits";
 import { notFound } from "next/navigation";
 import { BrandLogo } from "../../brand-logo";
 import { DivisionNav } from "./division-nav";
+import { WebhardClick } from "./webhard-click";
 import { RankMedal } from "../../medal";
 import { SITE_URL } from "../../links";
 import { answerOf, updatedOf } from "../summary";
@@ -230,6 +231,7 @@ export default async function RankingDetail({
           href={r.sourceUrl}
           target="_blank"
           rel={r.sourceUrl.startsWith("/go/") ? "sponsored nofollow noopener" : "noreferrer"}
+          {...(r.sourceUrl.startsWith("/go/") && { "data-webhard": r.name, "data-rank": r.rank ?? p.rows.indexOf(r) + 1 })}
         >
           <span className="dp-link-long">{p.rowLinkLabel}</span>
           {p.rowLinkShort && <span className="dp-link-short">{p.rowLinkShort}</span>} <b>→</b>
@@ -240,6 +242,7 @@ export default async function RankingDetail({
   const noteBeforeBar = p.slug === "korea-car-sales";
   return (
     <main className={`detail-page page-${p.slug}`}>
+      {p.rows.some((r) => r.sourceUrl?.startsWith("/go/")) && <WebhardClick />}
       {!p.noindex && (
         <script
           type="application/ld+json"
