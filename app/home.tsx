@@ -132,7 +132,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
             target.scrollIntoView({ behavior: "instant", block: "start" });
           }}>순위 둘러보기 <b>→</b></a></div>
         </div>
-        <div className="hero-board" aria-label="궁금한 순위" onMouseEnter={() => setHeroPaused(true)} onMouseLeave={() => setHeroPaused(false)} onFocus={() => setHeroPaused(true)} onBlur={() => setHeroPaused(false)}>
+        <div className="hero-board" data-place="hero" aria-label="궁금한 순위" onMouseEnter={() => setHeroPaused(true)} onMouseLeave={() => setHeroPaused(false)} onFocus={() => setHeroPaused(true)} onBlur={() => setHeroPaused(false)}>
           {heroQuestions.slice(heroSet * 3, heroSet * 3 + 3).map((item, i) => {
             
             return <a href={`/rankings/${item.slug}/`} className="hero-row" key={`${heroSet}-${item.slug}`} style={{ animationDelay: `${i * 90}ms` }}>
@@ -146,7 +146,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
         </div>
       </section>
 
-      <section className="ticker"><div><strong>주목할 랭킹</strong>
+      <section className="ticker" data-place="ticker"><div><strong>주목할 랭킹</strong>
         <RankingTicker>{[0, 1, 2, 3].map((copy) => hotRankings(hotDay, pages, slugByTitle).map((slug) => <a key={`${copy}-${slug}`} href={`/rankings/${slug}/`} aria-hidden={copy > 0 || undefined} tabIndex={copy > 0 ? -1 : undefined}>{topic(pageBySlug[slug].title)} <em>순위 보기 →</em></a>))}</RankingTicker>
       </div></section>
 
@@ -154,7 +154,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
         <div className="section-heading"><div><h2>분야별 인기 순위</h2></div></div>
         <div className="tabs" role="tablist">{categories.map((cat) => <button role="tab" aria-selected={active===cat} className={active===cat?"active":""} key={cat} onClick={()=>setActive(cat)}>{cat}</button>)}</div>
         <div className="layout">
-          <div className="card-grid">
+          <div className="card-grid" data-place="card" data-tab={active}>
             {filtered.map((item) => { const slug = slugByTitle[item.title]; return <article className={`rank-card t-${item.color}`} key={item.title}>
               <div className={`icon ${item.color}`}>{item.icon}</div><span className="badge">{updatedLabel(slug, pageBySlug)}</span>
               <small>{item.category}{ADULT.has(slug) && " · 19+"}</small><h3>{pageBySlug[slug]?.title||item.title}</h3>
@@ -163,7 +163,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
             </article>; })}
             {!filtered.length && <div className="empty">검색 결과가 없습니다. 다른 키워드를 입력해 보세요.</div>}
           </div>
-          <aside>
+          <aside data-place="trend">
             <div className="aside-title"><div><span>↗</span><p><small>{trendsAt ? `${trendsAt.split(" ").slice(0, 2).join(" ")} 실시간 검색어` : "오늘의 추천"}</small><strong>지금 주목할 랭킹</strong></p></div><em className="hot">급상승</em></div>
             <TrendRoll picks={picks}/>
             <p className="aside-source">{trendsAt ? <>출처 <a href="https://trends.google.co.kr/trending?geo=KR" target="_blank" rel="noreferrer">구글 트렌드</a> · <a href="https://namu.wiki/" target="_blank" rel="noreferrer">나무위키</a> 실시간 검색어 · {trendsAt} 기준</> : "출처 순위ZIP 편집 선정"}</p>
@@ -176,7 +176,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
         <div className="idea-chips">{upcoming.map((x,i)=><span key={x}><b>{String(i+1).padStart(2,"0")}</b>{x}</span>)}</div>
       </section>
 
-      <section className="suggest"><div><span>＋</span><p><small>찾는 순위가 없나요?</small><strong>궁금한 순위를 제안해 주세요</strong></p></div><a href={SUGGEST_FORM} target="_blank" rel="noreferrer">랭킹 제안하기 →</a></section>
+      <section className="suggest" data-place="suggest"><div><span>＋</span><p><small>찾는 순위가 없나요?</small><strong>궁금한 순위를 제안해 주세요</strong></p></div><a href={SUGGEST_FORM} target="_blank" rel="noreferrer">랭킹 제안하기 →</a></section>
       <footer><BrandLogo footer /><p>세상의 흥미로운 순위를 한곳에.</p><small>순위는 공개 자료와 자체 기준을 바탕으로 제공되며, 제휴 콘텐츠는 별도로 표시합니다.</small></footer>
     </main>
   );
