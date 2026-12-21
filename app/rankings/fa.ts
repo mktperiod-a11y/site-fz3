@@ -5,18 +5,20 @@ type Contract = {
   guaranteed?: number; conditional?: number; detail?: string; source: string;
 };
 
-const CHECKED = '2026.12.17';
+const CHECKED = '2026.12.21';
 const KBO = 'https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243';
 const TABLE = 'https://www.yna.co.kr/view/AKR20211223065200007';
 const YANG = 'https://www.yna.co.kr/view/AKR20221121123551007';
-const LOGOS: Record<string, string> = { 두산: 'Doosan', 롯데: 'Lotte', KIA: 'KIA', KT: 'KT', NC: 'NC', LG: 'LG', SSG: 'SSG', SK: 'SSG', 한화: 'Hanwha', 삼성: 'Samsung' };
+const LOGOS: Record<string, string> = { 두산: 'Doosan', 롯데: 'Lotte', KIA: 'KIA', KT: 'KT', NC: 'NC', LG: 'LG', SSG: 'SSG', SK: 'SSG', 한화: 'Hanwha', 삼성: 'Samsung', 키움: 'Kiwoom' };
 
 export const currentFaContracts: Contract[] = [
   { player: '구자욱', team: 'SSG', season: 2027, term: '8년', total: 308, guaranteed: 279, conditional: 29, source: 'https://www.ssglanders.com/media/news/detail?idx=19964' },
   { player: '원태인', team: '삼성', season: 2027, term: '4년', total: 195, guaranteed: 180, conditional: 15, source: 'https://www.samsunglions.com/intro/intro02.asp?act=view&idx=1017383' },
   { player: '홍창기', team: 'KIA', season: 2027, term: '4년', total: 100, guaranteed: 80, conditional: 20, source: 'https://www.yna.co.kr/view/AKR20261210111900007' },
   { player: '최지훈', team: 'SSG', season: 2027, term: '4년', total: 67, guaranteed: 58, conditional: 9, source: 'https://www.shinsegaegroupnewsroom.com/ssg-landers-sign-free-agent-contract-with-choi-ji-hoon/' },
+  { player: '김호령', team: '키움', season: 2027, term: '4년', total: 55, guaranteed: 35, conditional: 20, detail: '계약금 15억·연봉 합계 20억·옵션 20억', source: 'https://www.yna.co.kr/amp/view/AKR20261220019351007' },
   { player: '양의지', team: '두산', season: 2027, term: '2년', total: 55, guaranteed: 50, conditional: 5, source: 'https://www.yna.co.kr/view/AKR20261117055200007' },
+  { player: '정수빈', team: '두산', season: 2027, term: '4년', total: 44, guaranteed: 32, conditional: 12, detail: '계약금 20억·연봉 합계 12억·인센티브 12억', source: 'https://www.yna.co.kr/amp/view/AKR20261218103200007' },
   { player: '박상원', team: '한화', season: 2027, term: '2+2년', total: 27, guaranteed: 17, conditional: 10, detail: '계약금 4억·연봉 합계 13억·옵션 10억', source: 'https://www.yna.co.kr/view/AKR20261211151200007' },
   { player: '김태군', team: 'KIA', season: 2027, term: '3년', total: 25, guaranteed: 25, conditional: 0, detail: '계약금 10억 포함', source: 'https://tigers.co.kr/contents/press/1043151' },
   { player: '김상수', team: 'KT', season: 2027, term: '2+1년', total: 18, guaranteed: 15, conditional: 3, detail: '2년 최대 13억·옵션 충족 시 1년 최대 5억', source: 'https://www.yna.co.kr/view/AKR20261214057800007' },
@@ -66,12 +68,12 @@ const rowsOf = (contracts: Contract[], historical = false): RankingRow[] => {
 export const faPages: RankingPage[] = [
   {
     slug: 'kbo-fa-contracts-2027', title: '2027 시즌 KBO FA 계약금액 순위', category: '스포츠',
-    date: `${CHECKED} 확인`, auditDate: CHECKED, basis: '2027 FA 시장 · 발표된 계약 11건 · 옵션 포함 최대 총액',
-    description: '2026년 11월 17일 교섭을 시작한 2027 시즌 FA 시장에서 12월 17일까지 확인된 계약 11건입니다. 구자욱의 SSG 8년 최대 308억원이 가장 크고 원태인의 삼성 4년 최대 195억원이 2위입니다. 보장액은 발표된 계약금과 연봉의 합계이며, 옵션·연장 조건은 별도로 표시합니다. 미계약 선수와 협상 보도는 순위에 넣지 않습니다.',
+    date: `${CHECKED} 확인`, auditDate: CHECKED, basis: '2027 FA 시장 · 발표된 계약 13건 · 옵션 포함 최대 총액',
+    description: '2026년 11월 17일 교섭을 시작한 2027 시즌 FA 시장에서 12월 21일까지 확인된 계약 13건입니다. 구자욱의 SSG 8년 최대 308억원이 가장 크고 원태인의 삼성 4년 최대 195억원이 2위입니다. 보장액은 발표된 계약금과 연봉의 합계이며, 옵션·연장 조건은 별도로 표시합니다. 미계약 선수와 협상 보도는 순위에 넣지 않습니다.',
     source: 'KBO FA 승인 명단 · 구단 발표 및 발표 인용 보도', sourceUrl: KBO,
     dataLabel: `${CHECKED} 확인 · 2027 FA 계약 발표`, rows: rowsOf(currentFaContracts),
     faq: [
-      ['2027 시즌 FA 계약금액 1위는?', '2026년 12월 17일까지 확인한 계약 11건 중 구자욱의 SSG 8년 최대 308억원입니다. 보장 279억원과 옵션 29억원으로 구성됩니다.'],
+      ['2027 시즌 FA 계약금액 1위는?', '2026년 12월 21일까지 확인한 계약 13건 중 구자욱의 SSG 8년 최대 308억원입니다. 보장 279억원과 옵션 29억원으로 구성됩니다.'],
       ['지금은 2026년인데 왜 2027 FA인가요?', 'KBO가 2027년 FA 승인 선수로 공시한 시장입니다. 2026시즌 종료 후 협상해 다음 시즌부터 적용되는 계약을 비교합니다.'],
       ['계약 총액을 모두 받는다는 뜻인가요?', '아닙니다. 최대 총액에는 성적 옵션과 계약 연장 조건이 포함될 수 있습니다. 문승원의 2+1년처럼 기간 조건도 함께 확인해야 합니다.'],
       ['원태인의 계약 규모는 얼마인가요?', '삼성과 4년 최대 195억원에 계약했습니다. 계약금 100억원과 연봉 80억원이 보장되고 인센티브 15억원이 포함됩니다.'],
