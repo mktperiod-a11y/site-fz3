@@ -1,14 +1,14 @@
 {
   "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
-  "weekStart": "2026-12-07",
-  "weekEnd": "2026-12-13",
-  "checkedAt": "2026-12-17",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "checkedAt": "2026-12-24",
   "rows": [
     {
       "rank": 1,
       "title": "Hope",
       "season": "",
-      "weeks": 1,
+      "weeks": 2,
       "titleKo": "희망",
       "image": "/ranking-images/netflix/83253142.jpg",
       "videoId": 83253142
@@ -17,82 +17,78 @@
       "rank": 2,
       "title": "OK! Madam: Bon Voyage",
       "season": "",
-      "weeks": 2,
+      "weeks": 3,
       "titleKo": "오케이 마담: 본 보야지",
       "image": "/ranking-images/netflix/83193571.jpg",
       "videoId": 83193571
     },
     {
       "rank": 3,
-      "title": "The Journey to Gyeong-ju",
-      "season": "",
-      "weeks": 2,
-      "titleKo": "경주기행",
-      "image": "/ranking-images/netflix/83331275.jpg",
-      "videoId": 83331275
-    },
-    {
-      "rank": 4,
       "title": "Spider-Man: Brand New Day",
       "season": "",
-      "weeks": 3,
+      "weeks": 4,
       "titleKo": "스파이더맨: 브랜드 뉴 데이",
       "image": "/ranking-images/netflix/82647423.jpg",
       "videoId": 82647423
     },
     {
+      "rank": 4,
+      "title": "Kungfu (International Cut)",
+      "season": "",
+      "weeks": 1,
+      "videoId": 83101758,
+      "image": "/ranking-images/netflix/83101758.jpg"
+    },
+    {
       "rank": 5,
+      "title": "Proxies",
+      "season": "",
+      "weeks": 1,
+      "videoId": 82061938,
+      "image": "/ranking-images/netflix/82061938.jpg"
+    },
+    {
+      "rank": 6,
       "title": "Nobody",
       "season": "",
-      "weeks": 5,
+      "weeks": 6,
       "titleKo": "노바디",
       "image": "/ranking-images/netflix/81207977.jpg",
       "videoId": 81207977
     },
     {
-      "rank": 6,
-      "title": "Possible Love",
-      "season": "",
-      "weeks": 6,
-      "titleKo": "가능한 사랑",
-      "image": "/ranking-images/netflix/82106490.jpg",
-      "videoId": 82106490
-    },
-    {
       "rank": 7,
-      "title": "Christmas Carol",
+      "title": "The Journey to Gyeong-ju",
       "season": "",
-      "weeks": 6,
-      "titleKo": "크리스마스 캐럴",
-      "image": "/ranking-images/netflix/81674880.jpg",
-      "videoId": 81674880
+      "weeks": 3,
+      "titleKo": "경주기행",
+      "image": "/ranking-images/netflix/83331275.jpg",
+      "videoId": 83331275
     },
     {
       "rank": 8,
-      "title": "V",
+      "title": "Insidious: Out of the Further",
       "season": "",
       "weeks": 1,
-      "titleKo": "V",
-      "image": "/ranking-images/netflix/83236062.jpg",
-      "videoId": 83236062
+      "videoId": 83052781,
+      "image": "/ranking-images/netflix/83052781.jpg"
     },
     {
       "rank": 9,
-      "title": "Steps",
+      "title": "Bad Day",
       "season": "",
-      "weeks": 4,
-      "titleKo": "스텝스",
-      "image": "/ranking-images/netflix/81212809.jpg",
-      "videoId": 81212809
+      "weeks": 1,
+      "videoId": 81481306,
+      "image": "/ranking-images/netflix/81481306.jpg"
     },
     {
       "rank": 10,
-      "title": "How to Train Your Dragon",
+      "title": "Possible Love",
       "season": "",
-      "weeks": 1,
-      "titleKo": "드래곤 길들이기",
-      "image": "/ranking-images/netflix/83077834.jpg",
-      "videoId": 83077834
+      "weeks": 7,
+      "titleKo": "가능한 사랑",
+      "image": "/ranking-images/netflix/82106490.jpg",
+      "videoId": 82106490
     }
   ]
 }

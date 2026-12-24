@@ -1,14 +1,14 @@
 {
   "source": "https://www.netflix.com/tudum/top10/data/all-weeks-countries.tsv",
-  "weekStart": "2026-12-07",
-  "weekEnd": "2026-12-13",
-  "checkedAt": "2026-12-17",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "checkedAt": "2026-12-24",
   "rows": [
     {
       "rank": 1,
       "title": "Tantara",
       "season": "Limited Series",
-      "weeks": 1,
+      "weeks": 2,
       "titleKo": "탄타라",
       "image": "/ranking-images/netflix/81987920.jpg",
       "videoId": 81987920
@@ -17,7 +17,7 @@
       "rank": 2,
       "title": "Good Partner",
       "season": "Season 2",
-      "weeks": 4,
+      "weeks": 5,
       "titleKo": "굿파트너",
       "image": "/ranking-images/netflix/83355633.jpg",
       "videoId": 83355633
@@ -26,7 +26,7 @@
       "rank": 3,
       "title": "Gift",
       "season": "Limited Series",
-      "weeks": 2,
+      "weeks": 3,
       "titleKo": "기프트",
       "image": "/ranking-images/netflix/83132024.jpg",
       "videoId": 83132024
@@ -35,7 +35,7 @@
       "rank": 4,
       "title": "100 Days of Deception",
       "season": "Limited Series",
-      "weeks": 10,
+      "weeks": 11,
       "titleKo": "100일의 거짓말",
       "image": "/ranking-images/netflix/82682434.jpg",
       "videoId": 82682434
@@ -44,55 +44,55 @@
       "rank": 5,
       "title": "Nine to Six",
       "season": "Season1",
-      "weeks": 3,
+      "weeks": 4,
       "titleKo": "나인 투 식스",
       "image": "/ranking-images/netflix/83373837.jpg",
       "videoId": 83373837
     },
     {
       "rank": 6,
-      "title": "The Blue Road",
-      "season": "Limited Series",
-      "weeks": 4,
-      "titleKo": "푸른길",
-      "image": "/ranking-images/netflix/81941627.jpg",
-      "videoId": 81941627
-    },
-    {
-      "rank": 7,
       "title": "Sword & Silence",
       "season": "Season 1",
-      "weeks": 5,
+      "weeks": 6,
       "titleKo": "문무",
       "image": "/ranking-images/netflix/82799831.jpg",
       "videoId": 82799831
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "I am Solo",
-      "season": "Part 34",
-      "weeks": 10,
+      "season": "Part 34 - 35",
+      "weeks": 11,
       "titleKo": "나는 솔로",
-      "image": "/ranking-images/netflix/83179885.jpg",
-      "videoId": 83179885
+      "videoId": 83179885,
+      "image": "/ranking-images/netflix/83179885.jpg"
+    },
+    {
+      "rank": 8,
+      "title": "The Blue Road",
+      "season": "Limited Series",
+      "weeks": 5,
+      "titleKo": "푸른길",
+      "image": "/ranking-images/netflix/81941627.jpg",
+      "videoId": 81941627
     },
     {
       "rank": 9,
-      "title": "Special Ops: Lioness",
-      "season": "Season 1",
+      "title": "Signal",
+      "season": "Limited Series",
       "weeks": 1,
-      "titleKo": "스페셜 옵스: 라이오네스",
-      "image": "/ranking-images/netflix/81939829.jpg",
-      "videoId": 81939829
+      "titleKo": "시그널",
+      "videoId": 80987078,
+      "image": "/ranking-images/netflix/80987078.jpg"
     },
     {
       "rank": 10,
-      "title": "Good Partner",
+      "title": "Special Ops: Lioness",
       "season": "Season 1",
-      "weeks": 13,
-      "titleKo": "굿파트너",
-      "image": "/ranking-images/netflix/81784492.jpg",
-      "videoId": 81784492
+      "weeks": 2,
+      "titleKo": "스페셜 옵스: 라이오네스",
+      "image": "/ranking-images/netflix/81939829.jpg",
+      "videoId": 81939829
     }
   ]
 }

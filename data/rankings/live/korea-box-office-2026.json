@@ -7,14 +7,14 @@
       "title": "왕과 사는 남자",
       "movieCd": "20242837",
       "openDt": "2026-02-04",
-      "audience": 16937129
+      "audience": 16937209
     },
     {
       "rank": 2,
       "title": "오디세이",
       "movieCd": "20250654",
       "openDt": "2026-08-05",
-      "audience": 12383908
+      "audience": 12384279
     },
     {
       "rank": 3,
@@ -42,36 +42,36 @@
       "title": "암살자(들)",
       "movieCd": "20255033",
       "openDt": "2026-09-23",
-      "audience": 3497373
+      "audience": 3497409
     },
     {
       "rank": 7,
       "title": "극장판 치이카와: 인어 섬의 비밀",
       "movieCd": "20261807",
       "openDt": "2026-09-30",
-      "audience": 3311835
+      "audience": 3316414
     },
     {
       "rank": 8,
+      "title": "어벤져스: 둠스데이",
+      "movieCd": "20250808",
+      "openDt": "2026-12-16",
+      "audience": 3267350
+    },
+    {
+      "rank": 9,
       "title": "살목지",
       "movieCd": "20254121",
       "openDt": "2026-04-08",
       "audience": 3241884
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "토이 스토리 5",
       "movieCd": "20259781",
       "openDt": "2026-06-17",
-      "audience": 2952300
-    },
-    {
-      "rank": 10,
-      "title": "프로젝트 헤일메리",
-      "movieCd": "20261782",
-      "openDt": "2026-03-18",
-      "audience": 2936196
+      "audience": 2952749
     }
   ],
-  "checkedAt": "2026-12-21"
+  "checkedAt": "2026-12-24"
 }
