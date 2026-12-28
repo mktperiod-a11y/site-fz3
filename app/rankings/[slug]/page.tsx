@@ -7,6 +7,7 @@ import { rankingCountExceptions } from "../completion";
 import { PERSON_SLUGS, portraitOf } from "../portraits";
 import { notFound } from "next/navigation";
 import { BrandLogo } from "../../brand-logo";
+import { LegalLinks } from "../../legal/legal-page";
 import { DivisionNav } from "./division-nav";
 import { WebhardClick } from "./webhard-click";
 import { RankMedal } from "../../medal";
@@ -640,9 +641,10 @@ export default async function RankingDetail({
           ))}
         </section>
       )}
-      <footer className="dp-footer">
+      <footer className="dp-footer" data-place="footer">
         <div className="dp-wrap">
           <BrandLogo footer href="/" />
+          <LegalLinks />
         </div>
       </footer>
     </main>

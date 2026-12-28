@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { HomeRanking } from "./home-ranking";
 import { dateParts } from "./rankings/date-parts";
 import { BrandLogo } from "./brand-logo";
+import { LegalLinks } from "./legal/legal-page";
 import { TrendRoll } from "./trend-roll";
 import { Medal } from "./medal";
 import { catalog as rankings, PINNED_THIRD } from "./rankings/catalog";
@@ -183,7 +184,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
       </section>
 
       <section className="suggest" data-place="suggest"><div><span>＋</span><p><small>찾는 순위가 없나요?</small><strong>궁금한 순위를 제안해 주세요</strong></p></div><a href={SUGGEST_FORM} target="_blank" rel="noreferrer">랭킹 제안하기 →</a></section>
-      <footer><BrandLogo footer /><p>세상의 흥미로운 순위를 한곳에.</p><small>순위는 공개 자료와 자체 기준을 바탕으로 제공되며, 제휴 콘텐츠는 별도로 표시합니다.</small></footer>
+      <footer data-place="footer"><BrandLogo footer /><p>세상의 흥미로운 순위를 한곳에.</p><div className="footer-end"><small>순위는 공개 자료와 자체 기준을 바탕으로 제공됩니다.</small><LegalLinks /></div></footer>
     </main>
   );
 }
