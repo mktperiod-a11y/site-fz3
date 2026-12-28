@@ -182,3 +182,5 @@
 @media(prefers-reduced-motion:reduce){.medal-shine{animation:none!important}.rank-medal svg{animation:none}}
 
 @media(max-width:680px){.hero-board{padding:12px 14px}.hero-row{gap:10px;padding:8px 2px;height:60px;min-height:60px}.hero-row .ranking-thumbnail{width:36px;height:36px;font-size:18px}.hero-dots{padding-top:10px}}
+.footer-end{margin-left:auto;text-align:right}.footer-end small{font-size:10px}.footer-end .legal-links{margin-top:6px;font-size:11px;justify-content:flex-end}
+@media(max-width:680px){.footer-end{text-align:left}.footer-end small{display:block;line-height:1.6}.footer-end .legal-links{justify-content:flex-start;margin-top:8px}}

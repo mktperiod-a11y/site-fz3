@@ -25,7 +25,7 @@ fs.cpSync('dist/client', outDir, { recursive: true });
 fs.rmSync(path.join(outDir, '_headers'), { force: true });
 fs.writeFileSync(path.join(outDir, '.nojekyll'), '');
 
-const roots = new Set(['assets', 'rankings', 'go', '_vinext_fonts', 'feed.xml', ...fs.readdirSync('public')]);
+const roots = new Set(['assets', 'rankings', 'go', 'privacy', 'terms', '_vinext_fonts', 'feed.xml', ...fs.readdirSync('public')]);
 const escaped = [...roots].map((r) => r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
 const absolute = new RegExp(`(["'\`(=])/(${escaped})(?=[/"'\`)?#]|$)`, 'g');
 const homeLink = /((?:href=|\\?"href\\?":)\\?["'`])\/(\\?["'`#?])/g;
