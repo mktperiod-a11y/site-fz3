@@ -19,7 +19,7 @@ const categories: Category[] = ["전체", "스포츠", "미디어", "라이프",
 
 
 const heroQuestions = [
-  { icon: "⚾", question: "이번 FA 시장에서 가장 큰 계약은?", slug: "kbo-fa-contracts-2027" },
+  { icon: "⚾", question: "박동원·배정대의 FA 계약 규모는?", slug: "kbo-fa-contracts-2027" },
   { icon: "🎬", question: "올해 극장 관객 1위 영화는?", slug: "korea-box-office-2026" },
   { icon: "🍿", question: "이번 주 넷플릭스 영화 1위는?", slug: "netflix-korea-films-weekly" },
   { icon: "📺", question: "이번 주 넷플릭스 TV 1위는?", slug: "ott-content-weekly" },
@@ -61,7 +61,7 @@ function hotRankings(day: string, pages: HomeRanking[], slugByTitle: Record<stri
   let seed = [...day].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619), 2166136261) >>> 0;
   const random = () => { seed = (seed + 0x6d2b79f5) >>> 0; let t = seed; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-  const featured = ["korea-box-office-2026", "netflix-korea-films-weekly", "ott-content-weekly", "kbo-fa-contracts-2027", "korea-import-car-brands"];
+  const featured = ["korea-box-office-2026", "kbo-fa-contracts-2027", "netflix-korea-films-weekly", "ott-content-weekly", "korea-import-car-brands"];
   return [...featured.filter((slug) => pool.includes(slug)), ...pool.filter((slug) => !featured.includes(slug))].slice(0, count);
 }
 
@@ -97,7 +97,7 @@ export default function Home({ picks, trendsAt, hotDay, pages, slugByTitle }: { 
         return page ? dateParts(page.date, page.auditDate).updated ?? "" : "";
       };
       if (active === "전체" && !norm(query)) {
-        const featured = ["korea-box-office-2026", "netflix-korea-films-weekly", "ott-content-weekly"];
+        const featured = ["korea-box-office-2026", "kbo-fa-contracts-2027", "netflix-korea-films-weekly"];
         const order = (title: string) => featured.includes(slugByTitle[title]) ? featured.indexOf(slugByTitle[title]) : featured.length;
         const priority = order(a.title) - order(b.title);
         if (priority) return priority;

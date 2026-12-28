@@ -14,7 +14,7 @@
       "title": "오디세이",
       "movieCd": "20250654",
       "openDt": "2026-08-05",
-      "audience": 12384279
+      "audience": 12384870
     },
     {
       "rank": 3,
@@ -28,7 +28,7 @@
       "title": "군체",
       "movieCd": "20252402",
       "openDt": "2026-05-21",
-      "audience": 5954461
+      "audience": 5954527
     },
     {
       "rank": 5,
@@ -39,24 +39,24 @@
     },
     {
       "rank": 6,
-      "title": "암살자(들)",
-      "movieCd": "20255033",
-      "openDt": "2026-09-23",
-      "audience": 3497409
-    },
-    {
-      "rank": 7,
-      "title": "극장판 치이카와: 인어 섬의 비밀",
-      "movieCd": "20261807",
-      "openDt": "2026-09-30",
-      "audience": 3316414
-    },
-    {
-      "rank": 8,
       "title": "어벤져스: 둠스데이",
       "movieCd": "20250808",
       "openDt": "2026-12-16",
-      "audience": 3267350
+      "audience": 4587789
+    },
+    {
+      "rank": 7,
+      "title": "암살자(들)",
+      "movieCd": "20255033",
+      "openDt": "2026-09-23",
+      "audience": 3497430
+    },
+    {
+      "rank": 8,
+      "title": "극장판 치이카와: 인어 섬의 비밀",
+      "movieCd": "20261807",
+      "openDt": "2026-09-30",
+      "audience": 3361068
     },
     {
       "rank": 9,
@@ -73,5 +73,5 @@
       "audience": 2952749
     }
   ],
-  "checkedAt": "2026-12-24"
+  "checkedAt": "2026-12-28"
 }

@@ -5,7 +5,8 @@ type Contract = {
   guaranteed?: number; conditional?: number; detail?: string; source: string;
 };
 
-const CHECKED = '2026.12.21';
+const CHECKED = '2026.12.28';
+const HISTORICAL_CHECKED = '2026.12.21';
 const KBO = 'https://www.koreabaseball.com/MediaNews/Notice/View.aspx?bdSe=12243';
 const TABLE = 'https://www.yna.co.kr/view/AKR20211223065200007';
 const YANG = 'https://www.yna.co.kr/view/AKR20221121123551007';
@@ -18,12 +19,14 @@ export const currentFaContracts: Contract[] = [
   { player: '최지훈', team: 'SSG', season: 2027, term: '4년', total: 67, guaranteed: 58, conditional: 9, source: 'https://www.shinsegaegroupnewsroom.com/ssg-landers-sign-free-agent-contract-with-choi-ji-hoon/' },
   { player: '김호령', team: '키움', season: 2027, term: '4년', total: 55, guaranteed: 35, conditional: 20, detail: '계약금 15억·연봉 합계 20억·옵션 20억', source: 'https://www.yna.co.kr/amp/view/AKR20261220019351007' },
   { player: '양의지', team: '두산', season: 2027, term: '2년', total: 55, guaranteed: 50, conditional: 5, source: 'https://www.yna.co.kr/view/AKR20261117055200007' },
+  { player: '박동원', team: '두산', season: 2027, term: '4년', total: 50, guaranteed: 38, conditional: 12, detail: 'LG에서 이적', source: 'https://www.yna.co.kr/view/AKR20261221108300007' },
   { player: '정수빈', team: '두산', season: 2027, term: '4년', total: 44, guaranteed: 32, conditional: 12, detail: '계약금 20억·연봉 합계 12억·인센티브 12억', source: 'https://www.yna.co.kr/amp/view/AKR20261218103200007' },
   { player: '박상원', team: '한화', season: 2027, term: '2+2년', total: 27, guaranteed: 17, conditional: 10, detail: '계약금 4억·연봉 합계 13억·옵션 10억', source: 'https://www.yna.co.kr/view/AKR20261211151200007' },
   { player: '김태군', team: 'KIA', season: 2027, term: '3년', total: 25, guaranteed: 25, conditional: 0, detail: '계약금 10억 포함', source: 'https://tigers.co.kr/contents/press/1043151' },
   { player: '김상수', team: 'KT', season: 2027, term: '2+1년', total: 18, guaranteed: 15, conditional: 3, detail: '2년 최대 13억·옵션 충족 시 1년 최대 5억', source: 'https://www.yna.co.kr/view/AKR20261214057800007' },
   { player: '문승원', team: 'SSG', season: 2027, term: '2+1년', total: 15, guaranteed: 12.5, conditional: 2.5, detail: '연장 조건을 포함한 발표 총액', source: 'https://www.shinsegaegroupnewsroom.com/ssg-landers-re-sign-pitcher-moon-seung-won/' },
   { player: '전병우', team: '삼성', season: 2027, term: '4년', total: 14, guaranteed: 12, conditional: 2, source: 'https://www.yna.co.kr/view/AKR20261208077000007' },
+  { player: '배정대', team: '두산', season: 2027, term: '3년', total: 14, guaranteed: 9, conditional: 5, detail: 'KT와 계약 후 두산으로 트레이드', source: 'https://chosun-chosun-prod.cdn.arcpublishing.com/sports/baseball/2026/12/22/AVMN4UGWDREV5G624SOWLA5BWY/' },
   { player: '오태곤', team: 'SSG', season: 2027, term: '3년', total: 11, guaranteed: 9.4, conditional: 1.6, source: 'https://www.shinsegaegroupnewsroom.com/ssg-landers-sign-free-agent-contract-with-oh-tae-gon/' },
 ];
 
@@ -68,12 +71,12 @@ const rowsOf = (contracts: Contract[], historical = false): RankingRow[] => {
 export const faPages: RankingPage[] = [
   {
     slug: 'kbo-fa-contracts-2027', title: '2027 시즌 KBO FA 계약금액 순위', category: '스포츠',
-    date: `${CHECKED} 확인`, auditDate: CHECKED, basis: '2027 FA 시장 · 발표된 계약 13건 · 옵션 포함 최대 총액',
-    description: '2026년 11월 17일 교섭을 시작한 2027 시즌 FA 시장에서 12월 21일까지 확인된 계약 13건입니다. 구자욱의 SSG 8년 최대 308억원이 가장 크고 원태인의 삼성 4년 최대 195억원이 2위입니다. 보장액은 발표된 계약금과 연봉의 합계이며, 옵션·연장 조건은 별도로 표시합니다. 미계약 선수와 협상 보도는 순위에 넣지 않습니다.',
+    date: `${CHECKED} 확인`, auditDate: CHECKED, basis: '2027 FA 시장 · 발표된 계약 15건 · 옵션 포함 최대 총액',
+    description: '2026년 11월 17일 교섭을 시작한 2027 시즌 FA 시장에서 12월 28일까지 확인된 계약 15건입니다. 구자욱의 SSG 8년 최대 308억원이 가장 크고 원태인의 삼성 4년 최대 195억원이 2위입니다. 보장액은 발표된 계약금과 연봉의 합계이며, 옵션·연장 조건은 별도로 표시합니다. 미계약 선수와 협상 보도는 순위에 넣지 않습니다.',
     source: 'KBO FA 승인 명단 · 구단 발표 및 발표 인용 보도', sourceUrl: KBO,
     dataLabel: `${CHECKED} 확인 · 2027 FA 계약 발표`, rows: rowsOf(currentFaContracts),
     faq: [
-      ['2027 시즌 FA 계약금액 1위는?', '2026년 12월 21일까지 확인한 계약 13건 중 구자욱의 SSG 8년 최대 308억원입니다. 보장 279억원과 옵션 29억원으로 구성됩니다.'],
+      ['2027 시즌 FA 계약금액 1위는?', '2026년 12월 28일까지 확인한 계약 15건 중 구자욱의 SSG 8년 최대 308억원입니다. 보장 279억원과 옵션 29억원으로 구성됩니다.'],
       ['지금은 2026년인데 왜 2027 FA인가요?', 'KBO가 2027년 FA 승인 선수로 공시한 시장입니다. 2026시즌 종료 후 협상해 다음 시즌부터 적용되는 계약을 비교합니다.'],
       ['계약 총액을 모두 받는다는 뜻인가요?', '아닙니다. 최대 총액에는 성적 옵션과 계약 연장 조건이 포함될 수 있습니다. 문승원의 2+1년처럼 기간 조건도 함께 확인해야 합니다.'],
       ['원태인의 계약 규모는 얼마인가요?', '삼성과 4년 최대 195억원에 계약했습니다. 계약금 100억원과 연봉 80억원이 보장되고 인센티브 15억원이 포함됩니다.'],
@@ -82,10 +85,10 @@ export const faPages: RankingPage[] = [
   },
   {
     slug: 'kbo-fa-contracts-all-time', title: 'KBO 역대 FA 최고액 계약 TOP 20', category: '스포츠',
-    date: `${CHECKED} 확인`, auditDate: CHECKED, basis: '국내 단일 FA 계약 20건 · 계약 당시 발표 최대 총액 · 동률 공동 순위',
+    date: `${HISTORICAL_CHECKED} 확인`, auditDate: HISTORICAL_CHECKED, basis: '국내 단일 FA 계약 20건 · 계약 당시 발표 최대 총액 · 동률 공동 순위',
     description: '계약 한 건의 발표 최대 총액으로 비교한 역대 FA 상위 20건입니다. 1위는 구자욱의 2027 시즌 SSG 계약으로, 8년 최대 308억원입니다. 같은 선수의 다른 FA 계약은 각각 집계하고 비FA 다년계약은 제외합니다. 이후 옵션을 행사하지 않았더라도 당시 발표액으로 비교하므로 실제 수령액과 다릅니다.',
     source: '계약 규모 집계 보도 · 구단 계약 발표 인용 보도', sourceUrl: TABLE,
-    dataLabel: `${CHECKED} 확인 · FA 계약 당시 발표액`, rows: rowsOf(historicalFaContracts, true),
+    dataLabel: `${HISTORICAL_CHECKED} 확인 · FA 계약 당시 발표액`, rows: rowsOf(historicalFaContracts, true),
     faq: [
       ['역대 FA 단일 계약 최고액은?', '구자욱의 2027 시즌 SSG 계약으로, 8년 최대 308억원입니다. 계약금 150억원, 연봉 합계 129억원, 옵션 29억원으로 발표됐습니다.'],
       ['양의지가 152억원을 모두 받았나요?', '이 표는 실제 수령액 순위가 아닙니다. 양의지는 2026시즌 종료 후 뒤 2년 옵션을 행사하지 않고 새 FA 계약을 체결했습니다. 당시 발표된 최대 152억원을 비교 기준으로 유지합니다.'],
